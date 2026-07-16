@@ -6,7 +6,7 @@
 
 ### What I'm Working On
 
-- 🧠 Solving **340+ LeetCode problems** in JavaScript — pattern-first approach
+- 🧠 Solving **450+ LeetCode problems** in JavaScript — pattern-first approach
 - ⚛️ Building **React machine coding** components and custom hooks
 - 🎯 Targeting **Senior Frontend roles** at top product companies
 
@@ -34,7 +34,7 @@
 ### Featured Repo
 
 📌 [DSA Practice — JS Interview Prep](https://github.com/shikhasingh07/DSA-Practice-JS-Interview-Prep)
-> 340+ problems · LeetCode · NeetCode · GreatFrontEnd · All in JavaScript
+> 450+ problems · LeetCode · NeetCode · GreatFrontEnd · All in JavaScript
 
 ---
 
