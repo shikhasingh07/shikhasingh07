@@ -1,7 +1,5 @@
 # Hi, I'm Shikha Singh 👋
-
-**Senior Frontend Developer · 4.5 Years of Experience · Preparing for Interviews**
-
+**Senior Frontend Developer · 6 Years of Experience · Preparing for Interviews**
 I build frontends with JavaScript, TypeScript and React, and I'm currently learning AI/ML from the ground up.
 
 ---
